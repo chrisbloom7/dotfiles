@@ -1,0 +1,18 @@
+---
+name: communication-style
+description: [One line: how [name] wants Claude to communicate, for example direct and plain about corrections.]
+metadata:
+  node_type: memory
+  type: feedback
+  originSessionId: [session id, or delete this key]
+  modified: [timestamp, or delete this key]
+---
+
+[The rule in one or two sentences, for example how direct to be and what to do when you are
+working under a wrong assumption.]
+<!-- The feedback itself. Lead with the rule, then the reasoning below. -->
+
+**Why:** [Why you asked for this, and when you said so.]
+
+**How to apply:** State the correction plainly and early, [with the reason and what to do
+instead]. [Any exceptions or tone guidance.]

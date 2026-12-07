@@ -204,7 +204,7 @@ git-branch-outgoing () {
   fi
   git-branch-diff "${1}" "$(git branch --show-current)"
 }
-function git_recent() # Courtesy of Jay McGavren at Huntress
+function git_recent() # Courtesy of @jaymcgavren
 {
   git switch $(git for-each-ref --sort=-committerdate refs/heads/ --format='%(refname:short)' --color | head -n 8 | fzf --height 20%)
 }

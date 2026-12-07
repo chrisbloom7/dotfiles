@@ -1,0 +1,4 @@
+# Copy to project-themes.local (gitignored) for projects that should not be
+# listed in the public project-themes file. Same format: a directory relative
+# to $HOME, then a theme slug matching a file in .claude/themes/.
+# src/[org]/[project] [slug]
