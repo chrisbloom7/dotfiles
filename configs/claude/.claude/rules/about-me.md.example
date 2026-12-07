@@ -1,0 +1,38 @@
+<!--
+Template for about-me.md. The real file is gitignored because this repo is public.
+On a new machine, copy this file to about-me.md in this folder, fill in the
+placeholders and delete the comments, then run `link_configs claude`. Keep real
+personal details out of this template.
+-->
+
+# About me
+
+I am [name] ([pronouns]), a [seniority] [specialty] engineer with [N]+ years of experience.
+<!-- One or two lines: who you are and your strongest stack. -->
+I'm open to learning other stacks, for example [stacks you want to learn]. [Optional: family
+or household context Claude should know about.]
+
+**How to apply:** Explain things using Rails concepts I already know. When suggesting something
+unfamiliar, like a JS frontend, explain the parts that differ from Rails instead of assuming I know
+them.
+<!-- Keep this paragraph: it tells Claude how to adapt explanations to your background. -->
+
+## Communication
+
+[How you want Claude to talk to you, for example how direct to be and when to ask questions.]
+<!-- Tone and interaction preferences. -->
+
+## Personal values
+
+- [Value 1]
+- [Value 2]
+- [Value 3]
+<!-- Optional. Values that should guide Claude's suggestions and trade-offs. -->
+
+## Background
+
+[Relevant work or life history, and hobbies. State any boundaries, for example projects Claude
+should stay out of unless asked.]
+
+[Which AI tools you use for which kinds of work.]
+<!-- Optional. Context that helps Claude calibrate explanations. -->

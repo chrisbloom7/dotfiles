@@ -4,3 +4,22 @@
 /Brewfile*.lock.json
 /Brewfile*.local
 /.claude/settings.local.json
+
+# Personal Claude context (the tracked template is about-me.md.example)
+/configs/claude/.claude/rules/about-me.md
+
+# Claude project themes are private by default: only the themes allow-listed
+# below are tracked. Templates are *.example.
+/configs/claude/.claude/themes/*.json
+!/configs/claude/.claude/themes/chrisbloom7.json
+!/configs/claude/.claude/themes/earrrl.json
+!/configs/claude/.claude/themes/hubspot.json
+!/configs/claude/.claude/themes/open5e.json
+!/configs/claude/.claude/themes/ossf.json
+!/configs/claude/.claude/themes/rails.json
+!/configs/claude/.claude/themes/ruby-grape.json
+!/configs/claude/.claude/themes/rubygems.json
+!/configs/claude/.claude/themes/samvbeckmann.json
+!/configs/claude/.claude/themes/sandbox.json
+!/configs/claude/.claude/themes/slack-ruby.json
+/configs/claude/hooks/project-themes.local

@@ -1,0 +1,31 @@
+---
+name: user-profile
+description: "Who [name] is: [pronouns], [household], [background and values, in one line]. Read before asking anything personal."
+metadata:
+  node_type: memory
+  type: user
+  originSessionId: [session id, or delete this key]
+  modified: [timestamp, or delete this key]
+---
+
+**Identity.** [Name, pronouns, location, household.]
+<!-- Basic facts Claude should not have to ask for again. -->
+
+**Professional.** [Seniority, specialty, years of experience, current role.]
+
+**Before your current career.** [Earlier work or life history that shapes how you think.]
+<!-- Optional. -->
+
+**Personal values (your own statements).** [Values you stated, in your words.]
+<!-- Optional. Record only what you said, not inferences. -->
+
+**Hobbies and interests.** [Anything that helps Claude connect with how you work.]
+<!-- Optional. -->
+
+**AI tool use.** [Which tools you use for which kinds of work.]
+<!-- Optional. -->
+
+**Why:** [Why you shared this, for example to make sessions more useful.]
+
+**How to apply:** Ask when unsure about a personal detail instead of guessing. [Any other
+guidance on how to use the details above, including topics to leave alone.]

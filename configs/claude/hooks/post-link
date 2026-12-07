@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Claude Code themes color each project's input box border. A project picks its
 # theme through the gitignored .claude/settings.local.json, which a fresh
-# machine does not have, so write the theme key from hooks/project-themes.
+# machine does not have, so write the theme key from hooks/project-themes and,
+# when present, the gitignored hooks/project-themes.local (same format).
 # Never overwrites an existing theme key.
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -26,4 +27,4 @@ while read -r rel slug; do
   [[ -f "${settings}" ]] || echo '{}' > "${settings}"
   jq --arg theme "custom:${slug}" '. + {theme: $theme}' "${settings}" > "${settings}.tmp"
   mv "${settings}.tmp" "${settings}"
-done < project-themes
+done < <(cat project-themes; [[ -f project-themes.local ]] && cat project-themes.local || true)

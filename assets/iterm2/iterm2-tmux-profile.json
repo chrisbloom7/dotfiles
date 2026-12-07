@@ -183,7 +183,7 @@
   "Description" : "Default",
   "Unlimited Scrollback" : false,
   "Use Italic Font" : true,
-  "Working Directory" : "\/Users\/chris.bloom",
+  "Working Directory" : "~",
   "Selected Text Color (Dark)" : {
     "Red Component" : 0.49758257900466857,
     "Color Space" : "P3",
@@ -391,7 +391,7 @@
     "Alpha Component" : 1,
     "Green Component" : 0.028469078401094777
   },
-  "Background Image Location" : "\/Users\/chris.bloom\/Dropbox\/Zoom Backgrounds\/asym-blueprint-7.png",
+  "Background Image Location" : "",
   "Icon" : 1,
   "Ansi 5 Color (Dark)" : {
     "Red Component" : 0.6456521450250633,
