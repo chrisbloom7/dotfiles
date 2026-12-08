@@ -7,6 +7,7 @@
 
 # Homebrew prefix differs by machine: Apple silicon, Intel, Linux
 for _brew in /opt/homebrew/bin/brew /usr/local/bin/brew /home/linuxbrew/.linuxbrew/bin/brew; do [[ -x "${_brew}" ]] && { eval "$("${_brew}" shellenv)"; break; }; done; unset _brew
+export HOMEBREW_NO_ENV_HINTS=1
 
 # Machine-specific overrides (not tracked in dotfiles)
 [[ -f "${HOME}/.zprofile.local" ]] && source "${HOME}/.zprofile.local" || true

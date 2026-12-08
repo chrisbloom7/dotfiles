@@ -173,3 +173,5 @@ export CLAUDE_NOTIFY=1
 # if command -v tmux &>/dev/null && [[ -z "$TMUX" ]]; then
 #   tmux new-session -A -s main
 # fi
+
+export HOMEBREW_NO_ENV_HINTS=1
